@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio Syahwali Khan Habibi Harahap</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .typing {
+      border-right: 2px solid #2563eb;
+      animation: blink 1s infinite;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    @keyframes blink {
+      0%, 50% { border-color: transparent; }
+      51%, 100% { border-color: #2563eb; }
+    }
+    .mobile-menu-hidden {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    .mobile-menu-visible {
+      max-height: 500px;
+      opacity: 1;
+    }
+    header {
+      backdrop-filter: saturate(180%) blur(10px);
+      background-color: rgba(255, 255, 255, 0.8);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+  <!-- Header -->
+  <header class="fixed top-0 w-full shadow z-50">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <div class="flex items-center">
+        <h1 class="text-xl font-bold text-blue-600">Syahwali Khan</h1>
+      </div>
+      <div class="hidden md:flex space-x-8">
+        <a href="#hero" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+        <a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a>
+        <a href="#experience" class="text-gray-700 hover:text-blue-600 transition">Experience</a>
+        <a href="#achievements" class="text-gray-700 hover:text-blue-600 transition">Achievements</a>
+        <a href="#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+      </div>
+      <div class="md:hidden">
+        <button id="mobile-menu-btn" class="text-gray-700 focus:outline-none" aria-label="Toggle menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="md:hidden bg-white shadow mobile-menu-hidden">
+      <div class="px-4 py-4 space-y-4">
+        <a href="#hero" class="block text-gray-700 hover:text-blue-600">Home</a>
+        <a href="#about" class="block text-gray-700 hover:text-blue-600">About</a>
+        <a href="#experience" class="block text-gray-700 hover:text-blue-600">Experience</a>
+        <a href="#achievements" class="block text-gray-700 hover:text-blue-600">Achievements</a>
+        <a href="#contact" class="block text-gray-700 hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="pt-20 pb-16 bg-gradient-to-r from-blue-600 to-purple-700 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2 text-center md:text-left fade-in">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">Hi, I'm <span class="text-yellow-300">Syahwali Khan Habibi Harahap</span></h1>
+        <p id="typing-effect" class="text-xl md:text-2xl typing mb-6">Mahasiswa Ilmu Komputer IPB University</p>
+        <a href="#contact" class="bg-yellow-300 text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition">Get In Touch</a>
+      </div>
+      <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+        <img src="./New folder/Syahwali.JPG" alt="Foto profil Syahwali Khan Habibi Harahap" class="rounded-full w-64 h-64 md:w-80 md:h-80 shadow-lg object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">About Me</h2>
+      <div class="flex flex-col md:flex-row items-center fade-in gap-8">
+        <div class="md:w-1/2">
+          <ul class="text-gray-700 space-y-3 text-lg leading-relaxed">
+            <li><strong>Nama                 :</strong> Syahwali Khan Habibi Harahap</li>
+            <li><strong>Tempat, Tanggal Lahir:</strong> Bekasi, 09 November 2005</li>
+            <li><strong>Pendidikan           :</strong> Mahasiswa Ilmu Komputer, IPB University</li>
+            <li><strong>Hobi                 :</strong> Basket dan Bersosialisasi</li>
+            <li>Saya merupakan mahasiswa ilmu komputer IPB University angkatan 2024 yang selalu mempunyai rasa ingin tahu lebih terhadap sesuatu.</li>
+          </ul>
+        </div>
+        <div class="md:w-1/2">
+          <img src="./New folder/Syahwali.JPG" alt="Ilustrasi mahasiswa IPB University sedang belajar komputer" class="rounded-lg shadow-lg object-cover w-full" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="py-16 bg-gray-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Pengalaman</h2>
+      <ul class="list-disc list-inside space-y-3 text-gray-700 text-lg fade-in max-w-3xl mx-auto">
+        <li>Ketua OSDQ SMAIT Darul Quran periode 2022/2023</li>
+        <li>Ketua Lapang Wonderkind Festival 2023</li>
+        <li>Tasmi' Bil Ghoib 30 Juz sekali duduk 2024</li>
+        <li>Anggota DEA (Dewan Eksekutif Asrama) periode 2024/2025</li>
+        <li>Anggota LPQ (Lembaga Pengajaran Al-Quran) Al-Hurriyah periode 2024-sekarang</li>
+        <li>Anggota DEKMA (Dewan Keagamaan dan Mentalitas Asrama) periode 2024/2025</li>
+        <li>Ketua Forum SS (Sejuta Senyuman) periode 2024-sekarang</li>
+        <li>Volunteer Imam Muda Salman Batch 5 2024/2025</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Prestasi</h2>
+      <ul class="list-disc list-inside space-y-3 text-gray-700 text-lg fade-in max-w-4xl mx-auto">
+        <li>Delegasi cabang 20 Juz Putra Kontingen IPB University pada MTQMN 2025</li>
+        <li>Delegasi cabang 20 Juz Putra kontingen Kabupaten Bogor pada MTQ ke-38 Provinsi Jawa Barat 2024</li>
+        <li>Juara 1 cabang 20 Juz Putra MTQ ke-45 Kabupaten Bogor 2023</li>
+        <li>Juara 2 cabang 20 Juz Putra MTQ ke-44 Kabupaten Bogor 2022</li>
+        <li>Juara 2 cabang 20 Juz Putra MTQ ke-54 Kabupaten Tangerang 2024</li>
+        <li>Juara 2 cabang 20 Juz Putra MTQ ke-55 Kabupaten Serang 2023</li>
+        <li>Juara 2 cabang 20 Juz Putra MTQ ke-21 Kota Cilegon 2022</li>
+        <li>Juara 2 cabang 10 Juz Putra MTQ Seri-Fest IPB University 2024</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-gray-100">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Kontak</h2>
+      <div class="bg-white p-8 rounded-lg shadow-md fade-in">
+        <p class="mb-4 text-lg text-gray-700">Anda dapat menghubungi saya melalui:</p>
+        <ul class="space-y-3 text-gray-700 text-lg">
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/6282117250177" target="_blank" class="text-blue-600 hover:underline">0821-1725-0177</a></li>
+          <li><strong>Instagram:</strong> <a href="https://www.instagram.com/syhwli._" target="_blank" class="text-blue-600 hover:underline">www.instagram.com/syhwli._</a></li>
+          <li><strong>Email:</strong> <a href="mailto:habibihrp888@gmail.com" class="text-blue-600 hover:underline">habibihrp888@gmail.com</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/syahwali-khan-habibi-harahap-868aa8323?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
+" class="text-blue-600 hover:underline">Syahwali Khan Habibi Harahap</a></li>
+        </ul>
+        <form class="mt-8 space-y-4" onsubmit="event.preventDefault(); alert('Terima kasih sudah menghubungi saya!'); this.reset();">
+          <div>
+            <label for="name" class="block text-gray-700 font-medium mb-1">Nama</label>
+            <input id="name" type="text" required placeholder="Nama Anda" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:border-blue-500" />
+          </div>
+          <div>
+            <label for="email" class="block text-gray-700 font-medium mb-1">Email</label>
+            <input id="email" type="email" required placeholder="email@domain.com" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:border-blue-500" />
+          </div>
+          <div>
+            <label for="message" class="block text-gray-700 font-medium mb-1">Pesan</label>
+            <textarea id="message" rows="4" required placeholder="Tulis pesan Anda..." class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:border-blue-500"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition">Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p>© 2024 Syahwali Khan Habibi Harahap. All rights reserved.</p>
+      <div class="mt-4 space-x-4">
+        <a href="https://www.instagram.com/syhwli._" target="_blank" class="text-gray-400 hover:text-white transition">Instagram</a>
+        <a href="mailto:habibihrp888@gmail.com" class="text-gray-400 hover:text-white transition">Email</a>
+        <a href="https://wa.me/6282117250177" target="_blank" class="text-gray-400 hover:text-white transition">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Intersection Observer for fade-in animations
+    const observerOptions = { threshold: 0.1 };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('mobile-menu-hidden');
+      mobileMenu.classList.toggle('mobile-menu-visible');
+    });
+
+    // Typing effect
+    const typingText = "Mahasiswa Ilmu Komputer IPB University";
+    const typingElement = document.getElementById('typing-effect');
+    typingElement.textContent = '';
+    let i = 0;
+    function typeWriter() {
+      if (i < typingText.length) {
+        typingElement.textContent += typingText.charAt(i);
+        i++;
+        setTimeout(typeWriter, 70);
+      } else {
+        typingElement.classList.remove('typing');
+      }
+    }
+    setTimeout(typeWriter, 800);
+  </script>
+</body>
+</html>
